@@ -1,0 +1,17 @@
+{
+  "name": "videoboost-ai-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure server-side bridge between the VideoBoost AI iOS app and Magic Hour video generation API.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.1.0"
+  }
+}
